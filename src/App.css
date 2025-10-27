@@ -129,3 +129,51 @@ li.main-list {
   text-decoration: underline;
 }
 
+nav {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 1000;
+  background: #1d1f1d;
+  margin: 20px 30px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+.coindescription {
+  color: rgb(255, 10, 251);
+}
+
+/**/
+table {
+  width: 100%;
+  border-collapse: collapse;       
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+
+tr {
+  border-bottom: 1px solid #2a2a2a; 
+}
+
+
+
+
+th {
+  text-align: left;
+  background-color: #5e198d;
+  color: #fc6c89;
+  font-weight: 600;
+  padding: 8px 10px;
+  width: 40%;                      
+  border-right: 1px solid #2a2a2a;  
+}
+
+td {
+  background-color: #1e1e1e;
+  color: #fff;
+  padding: 16px 20px;
+}
